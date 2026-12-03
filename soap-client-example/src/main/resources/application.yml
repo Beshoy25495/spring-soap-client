@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+soap:
+  client:
+    clients:
+      echo:
+        endpoint: http://localhost:${server.port}/mock/soap
+        packages-to-scan:
+          - com.bwagih.soap.example.contract
+        operations:
+          echo:
+            soap-action: urn:echo

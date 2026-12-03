@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:echo="urn:example:echo">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <echo:EchoRequest>
+            <echo:Message><!-- soap-template:message -->example</echo:Message>
+        </echo:EchoRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
